@@ -13,7 +13,7 @@ npm install
 # Start the development server
 npm run dev
 
-# Run the test suite (36 tests across 6 files)
+# Run the test suite (59 tests across 7 files)
 npm run test
 
 ```
